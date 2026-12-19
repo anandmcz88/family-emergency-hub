@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123b55">
+<title>Family Emergency Hub | Ireland & India</title>
+<style>
+:root{--navy:#123b55;--blue:#176b87;--pale:#eef5f8;--ink:#172b38;--muted:#60717b;--red:#a32929;--line:#d8e2e8}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;background:#f5f8fa;color:var(--ink)}
+header{background:var(--navy);color:white;padding:28px 18px}header .wrap,main{max-width:980px;margin:auto}h1{margin:0 0 6px;font-size:clamp(1.7rem,5vw,2.4rem)}header p{margin:0;color:#d9e8ef}
+main{padding:18px}.alert{background:#fff3f1;border-left:4px solid var(--red);padding:13px 15px;border-radius:8px;margin:0 0 18px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}nav button,.btn{border:0;border-radius:9px;padding:10px 14px;background:#e2edf2;color:var(--navy);font-weight:650;cursor:pointer}nav button.active,.btn.primary{background:var(--blue);color:white}
+section.panel{display:none}section.panel.active{display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px}
+.card{background:white;border:1px solid var(--line);border-radius:13px;padding:16px;margin:0 0 13px}.card h2,.card h3{margin:0 0 8px;color:var(--navy)}.number{font-size:2rem;font-weight:800;color:var(--red);line-height:1.2}.muted{color:var(--muted);font-size:.92rem}
+label{display:block;font-weight:650;margin:10px 0 4px}input,textarea{width:100%;padding:10px;border:1px solid #bdcbd3;border-radius:8px;font:inherit}textarea{min-height:75px}ul{padding-left:22px}li{margin:6px 0}.check{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}.check input{width:auto;margin-top:5px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:25px 15px}
+@media print{nav,.actions,footer{display:none!important}body{background:white}section.panel{display:block!important}.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>Family Emergency Hub</h1><p>A practical family safety plan for Ireland and India</p></div></header>
+<main>
+<div class="alert"><strong>In an immediate emergency:</strong> Call the local emergency number first. This website is a planning aid, not an emergency response service.</div>
+<nav aria-label="Main navigation">
+<button class="active" data-tab="overview">Overview</button><button data-tab="contacts">Family contacts</button><button data-tab="guide">Emergency guide</button><button data-tab="checklist">Preparedness checklist</button><button data-tab="whatsapp">WhatsApp check-in</button>
+</nav>
+<section id="overview" class="panel active">
+<div class="grid">
+<div class="card"><h2>Ireland</h2><div class="number">112 / 999</div><p>Ambulance, fire service, Gardaí (police) and other emergencies.</p></div>
+<div class="card"><h2>India</h2><div class="number">112</div><p>National emergency response number.</p></div>
+</div>
+<div class="card"><h2>Family arrangement</h2><ul><li><strong>Ireland:</strong> Anand and sister.</li><li><strong>India:</strong> Wife and three children.</li><li><strong>Main communication channel:</strong> WhatsApp.</li></ul><p class="muted">Agree who will contact emergency services locally and who will update the rest of the family.</p></div>
+<div class="card"><h2>First priorities</h2><ol><li>Move everyone away from immediate danger.</li><li>Call the local emergency number.</li><li>Give the exact location and nature of the emergency.</li><li>Contact family using WhatsApp when it is safe.</li><li>Keep phones charged and follow official instructions.</li></ol></div>
+</section>
+<section id="contacts" class="panel">
+<div class="card"><h2>Family contact directory</h2><p class="muted">Enter details on this device if useful. This basic website does not send or synchronise them to other family members. Avoid entering sensitive information on a public/shared device.</p>
+<label for="anand">Anand — Ireland phone</label><input id="anand" type="tel" placeholder="Add phone number">
+<label for="sister">Sister — Ireland phone</label><input id="sister" type="tel" placeholder="Add phone number">
+<label for="wife">Wife — India phone</label><input id="wife" type="tel" placeholder="Add phone number">
+<label for="backup">Trusted backup contact</label><input id="backup" type="text" placeholder="Name and phone number">
+<label for="addressie">Important Ireland address / meeting point</label><textarea id="addressie" placeholder="Add details"></textarea>
+<label for="addressin">Important India address / meeting point</label><textarea id="addressin" placeholder="Add details"></textarea>
+<div class="actions"><button class="btn primary" onclick="window.print()">Print contact sheet</button><button class="btn" onclick="clearContacts()">Clear fields</button></div>
+</div>
+</section>
+<section id="guide" class="panel">
+<div class="card"><h2>Medical emergency</h2><ol><li>Check that the scene is safe.</li><li>Call 112/999 in Ireland or 112 in India.</li><li>Give the exact location, callback number and what happened.</li><li>Follow the call-taker's instructions. Do not move someone with a suspected serious injury unless they are in immediate danger.</li><li>Notify family when safe.</li></ol></div>
+<div class="card"><h2>Fire or evacuation</h2><ol><li>Raise the alarm and leave immediately using a safe exit.</li><li>Do not use lifts during a fire.</li><li>Stay outside at the agreed meeting point.</li><li>Call the local emergency number. Do not re-enter until authorities say it is safe.</li></ol></div>
+<div class="card"><h2>Severe weather or flooding</h2><ol><li>Follow local authority and weather-service alerts.</li><li>Move to a safer place if advised; avoid floodwater and never walk or drive through it.</li><li>Keep essential medication, documents, power bank and water ready.</li><li>Tell family your location and plan when safe.</li></ol></div>
+<div class="card"><h2>Cannot contact family</h2><ol><li>Send one clear WhatsApp message with your location and status.</li><li>Try a normal phone call or SMS if data is unavailable.</li><li>Contact the agreed backup person.</li><li>Agree a next check-in time; avoid repeated messages that drain battery.</li></ol></div>
+</section>
+<section id="checklist" class="panel">
+<div class="card"><h2>Family preparedness checklist</h2><p class="muted">Tick items as your family completes them. Progress is kept only in this browser session.</p><div id="checks"></div><div class="actions"><button class="btn" onclick="resetChecks()">Reset checklist</button><button class="btn primary" onclick="window.print()">Print plan</button></div></div>
+</section>
+<section id="whatsapp" class="panel">
+<div class="card"><h2>WhatsApp safety check-in</h2><p>Prepare a short update to send to your family.</p>
+<label for="status">Your status</label><input id="status" placeholder="e.g. I am safe">
+<label for="location">Your current location</label><input id="location" placeholder="Town / area (avoid sharing publicly)">
+<label for="need">What you need / next update</label><textarea id="need" placeholder="e.g. No help needed. I will check in again in one hour."></textarea>
+<div class="actions"><button class="btn primary" onclick="copyMessage()">Copy WhatsApp message</button><a class="btn" href="https://wa.me/" target="_blank" rel="noopener">Open WhatsApp</a></div><p id="copyresult" class="muted" aria-live="polite"></p></div>
+</section>
+</main>
+<footer>Keep this plan updated and share a printed copy with trusted family members. In an emergency, follow local emergency-service instructions.</footer>
+<script>
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));document.querySelectorAll('section.panel').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById(b.dataset.tab).classList.add('active')}));
+const items=['Save Ireland emergency numbers 112 and 999 in phones','Save India emergency number 112 in phones','Exchange and verify family phone numbers','Agree a primary and backup WhatsApp contact','Choose a meeting point in Ireland','Choose a meeting point in India','Keep key documents and emergency contacts accessible','Keep a charged power bank and essential supplies ready','Share a printed copy of this plan with family'];
+const checkRoot=document.getElementById('checks');items.forEach((s,i)=>{const label=document.createElement('label');label.className='check';const input=document.createElement('input');input.type='checkbox';input.id='c'+i;const span=document.createElement('span');span.textContent=s;label.append(input,span);checkRoot.append(label)});
+function resetChecks(){checkRoot.querySelectorAll('input').forEach(x=>x.checked=false)}
+function clearContacts(){['anand','sister','wife','backup','addressie','addressin'].forEach(id=>document.getElementById(id).value='')}
+async function copyMessage(){const message=`FAMILY SAFETY CHECK-IN\nStatus: ${document.getElementById('status').value||'Not specified'}\nLocation: ${document.getElementById('location').value||'Not specified'}\nUpdate: ${document.getElementById('need').value||'No further details'}\nPlease acknowledge when received.`;const out=document.getElementById('copyresult');try{await navigator.clipboard.writeText(message);out.textContent='Message copied. Open WhatsApp and paste it into your family chat.'}catch(e){out.textContent=message}}
+</script>
+</body></html>
